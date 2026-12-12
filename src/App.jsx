@@ -64,7 +64,7 @@ const services = [
 const CRAFT_MEDIA = {
   '01': { img: '/brisbane.jpg', w: 2576, h: 1644, pos: '72% 50%' },
   '02': { video: '/hero-drone-m.mp4', poster: '/hero-drone.jpg' },
-  '03': { img: '/noir.jpg', w: 1400, h: 875 },
+  '03': { img: '/web-noir.jpg', back: '/work-zantara.jpg', w: 2576, h: 1146 },
 }
 
 const svcIcons = {
@@ -851,10 +851,17 @@ const goNext = () => {
               onClick={() => openSvc(s)}
               aria-haspopup="dialog"
             >
-              <span className="craft-media" aria-hidden="true">
+                          <span className="craft-media" aria-hidden="true">
                 {CRAFT_MEDIA[s.num]?.video
                   ? <video src={CRAFT_MEDIA[s.num].video} poster={CRAFT_MEDIA[s.num].poster} autoPlay muted loop playsInline preload="metadata" />
-                  : <img src={CRAFT_MEDIA[s.num]?.img} alt="" loading="lazy" width={CRAFT_MEDIA[s.num]?.w} height={CRAFT_MEDIA[s.num]?.h} />}
+                  : (
+                    <>
+                      {CRAFT_MEDIA[s.num]?.back && (
+                        <img className="craft-back" src={CRAFT_MEDIA[s.num].back} alt="" loading="lazy" />
+                      )}
+                      <img className="craft-front" src={CRAFT_MEDIA[s.num]?.img} alt="" loading="lazy" width={CRAFT_MEDIA[s.num]?.w} height={CRAFT_MEDIA[s.num]?.h} style={{ objectPosition: CRAFT_MEDIA[s.num]?.pos }} />
+                    </>
+                  )}
               </span>
               <span className="craft-scrim" aria-hidden="true" />
               <span className="craft-info">
