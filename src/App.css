@@ -4595,3 +4595,11 @@ iframe{
   .blog-grid{grid-template-columns:1fr;}
   .bp-wrap{padding:100px 20px 48px;}
 }
+/* ── Homepage services: 3 tiles (Photography / Aerial / Web) ── */
+/* 2-col tablet layout would orphan the 3rd tile, so let it span the full row */
+@media(min-width:521px) and (max-width:960px){
+  #services .craft-grid-3 > .craft-tile:last-child:nth-child(odd){
+    grid-column:1 / -1;
+    aspect-ratio:16 / 8;
+  }
+}
