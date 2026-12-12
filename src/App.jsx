@@ -62,7 +62,7 @@ const services = [
 
 // cinematic poster media for the three craft tiles, matching the lane pages
 const CRAFT_MEDIA = {
-  '01': { img: '/brisbane.jpg', w: 1800, h: 2400 },
+  '01': { img: '/brisbane.jpg', w: 2576, h: 1644, pos: '72% 50%' },
   '02': { video: '/hero-drone-m.mp4', poster: '/hero-drone.jpg' },
   '03': { img: '/work-zantara.jpg', w: 1400, h: 875 },
 }
