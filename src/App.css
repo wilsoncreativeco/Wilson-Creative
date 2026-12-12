@@ -4607,11 +4607,92 @@ iframe{
 @media(min-width:521px){
   #services .craft-tile{ aspect-ratio:4 / 5; }
 }
-/* ── Web Design tile: present the site as a framed browser window ── */
+/* ── Web Design tile: two browser windows, one stacked in front of the other ── */
 #services .craft-tile:nth-child(3) .craft-media{
+  isolation:isolate;
+  --bw:74%;             /* window width */
+  --bl:4%;  --bt:5%;    /* back window: left / top */
+  --fl:22%; --ft:25%;   /* front window: left / top */
+  --bh:31%; --fh:33%;   /* screenshot heights: back / front */
   background:
-    radial-gradient(80% 55% at 50% 28%, rgba(197,164,74,.24), transparent 70%),
+    radial-gradient(80% 50% at 50% 30%, rgba(197,164,74,.22), transparent 70%),
     linear-gradient(160deg, #17151b 0%, #0b0a0e 78%);
+}
+
+/* browser title bars: ::before = back window, ::after = front window */
+#services .craft-tile:nth-child(3) .craft-media::before,
+#services .craft-tile:nth-child(3) .craft-media::after{
+  content:'';
+  position:absolute;
+  width:var(--bw);
+  height:24px;
+  border-radius:12px 12px 0 0;
+  border:1px solid rgba(197,164,74,.35);
+  border-bottom:none;
+  background:
+    radial-gradient(circle at 15px 12px, #ff5f57 0 3.5px, transparent 4px),
+    radial-gradient(circle at 29px 12px, #febc2e 0 3.5px, transparent 4px),
+    radial-gradient(circle at 43px 12px, #28c840 0 3.5px, transparent 4px),
+    #1a181d;
+  transition:transform .6s var(--ease);
+}
+#services .craft-tile:nth-child(3) .craft-media::before{
+  z-index:1; top:var(--bt); left:var(--bl); filter:brightness(.8);
+}
+#services .craft-tile:nth-child(3) .craft-media::after{
+  z-index:3; top:var(--ft); left:var(--fl);
+  box-shadow:0 -10px 30px -10px rgba(0,0,0,.7);
+}
+
+/* the two screenshots */
+#services .craft-tile:nth-child(3) .craft-media img{
+  position:absolute;
+  width:var(--bw);
+  object-fit:cover;
+  object-position:top center;
+  border-radius:0 0 12px 12px;
+  border:1px solid rgba(197,164,74,.35);
+  border-top:none;
+  transform:none;
+  transition:transform .6s var(--ease);
+}
+#services .craft-tile:nth-child(3) .craft-media .craft-back{
+  z-index:1;
+  top:calc(var(--bt) + 24px);
+  left:var(--bl);
+  height:var(--bh);
+  filter:brightness(.72) saturate(.9);
+  box-shadow:0 22px 40px -24px rgba(0,0,0,.8);
+}
+#services .craft-tile:nth-child(3) .craft-media .craft-front{
+  z-index:3;
+  top:calc(var(--ft) + 24px);
+  left:var(--fl);
+  height:var(--fh);
+  filter:saturate(.92) contrast(1.02);
+  box-shadow:0 34px 60px -24px rgba(0,0,0,.9), 0 0 54px -20px rgba(197,164,74,.5);
+}
+
+/* hover: front window lifts a little more than the back one */
+#services .craft-tile:nth-child(3):hover .craft-media::after,
+#services .craft-tile:nth-child(3):hover .craft-media .craft-front{ transform:translateY(-4px); }
+#services .craft-tile:nth-child(3):hover .craft-media::before,
+#services .craft-tile:nth-child(3):hover .craft-media .craft-back{ transform:translateY(-2px); }
+
+/* tablet: the Web tile spans the full row, so windows go smaller and side-by-side-ish */
+@media(min-width:521px) and (max-width:960px){
+  #services .craft-grid-3 > .craft-tile:last-child:nth-child(odd){ aspect-ratio:16 / 9; }
+  #services .craft-tile:nth-child(3) .craft-media{
+    --bw:46%; --bl:10%; --fl:42%; --bt:20px; --ft:48px; --bh:104px; --fh:104px;
+  }
+}
+
+/* phone: slightly taller tile so both windows clear the text */
+@media(max-width:520px){
+  #services .craft-tile:nth-child(3){ aspect-ratio:4 / 3; }
+  #services .craft-tile:nth-child(3) .craft-media{
+    --bw:60%; --bl:4%; --fl:36%; --bt:8px; --ft:34px; --bh:58px; --fh:58px;
+  }
 }
 /* browser title bar */
 #services .craft-tile:nth-child(3) .craft-media::before{
