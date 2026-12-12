@@ -4607,3 +4607,46 @@ iframe{
 @media(min-width:521px){
   #services .craft-tile{ aspect-ratio:4 / 5; }
 }
+/* ── Web Design tile: present the site as a framed browser window ── */
+#services .craft-tile:nth-child(3) .craft-media{
+  background:
+    radial-gradient(80% 55% at 50% 28%, rgba(197,164,74,.24), transparent 70%),
+    linear-gradient(160deg, #17151b 0%, #0b0a0e 78%);
+}
+/* browser title bar */
+#services .craft-tile:nth-child(3) .craft-media::before{
+  content:'';
+  position:absolute;
+  z-index:1;
+  top:8%; left:9%;
+  width:82%; height:24px;
+  border-radius:12px 12px 0 0;
+  border:1px solid rgba(197,164,74,.35);
+  border-bottom:none;
+  background:
+    radial-gradient(circle at 15px 12px, #ff5f57 0 3.5px, transparent 4px),
+    radial-gradient(circle at 29px 12px, #febc2e 0 3.5px, transparent 4px),
+    radial-gradient(circle at 43px 12px, #28c840 0 3.5px, transparent 4px),
+    #1a181d;
+}
+/* the screenshot, sitting inside the frame */
+#services .craft-tile:nth-child(3) .craft-media img{
+  position:absolute;
+  top:calc(8% + 24px); left:9%;
+  width:82%; height:52%;
+  object-fit:cover;
+  object-position:top center;
+  border-radius:0 0 12px 12px;
+  border:1px solid rgba(197,164,74,.35);
+  border-top:none;
+  box-shadow:0 34px 60px -24px rgba(0,0,0,.9), 0 0 54px -20px rgba(197,164,74,.5);
+  transform:none;
+  filter:saturate(.9) contrast(1.02);
+}
+#services .craft-tile:nth-child(3):hover .craft-media img{ transform:translateY(-4px); }
+
+/* phones: tiles are short and wide, so shrink the frame to clear the text */
+@media(max-width:520px){
+  #services .craft-tile:nth-child(3) .craft-media::before{ top:12px; left:15%; width:70%; }
+  #services .craft-tile:nth-child(3) .craft-media img{ top:36px; left:15%; width:70%; height:62px; }
+}
