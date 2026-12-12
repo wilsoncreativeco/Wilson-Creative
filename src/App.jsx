@@ -9,23 +9,6 @@ import './App.css'
 const services = [
   {
     num: '01',
-    tag: 'Video',
-    name: 'Video Production',
-    line: 'Stories that move.',
-    desc: 'Cinematic brand films, commercials and short-form content that stop the scroll — and stay with people long after.',
-    deliverables: ['Brand Films', 'Commercials', 'Social Reels', 'Event Coverage'],
-    glow: '197,164,74',
-    approach: 'From a single hero film to an ongoing content engine, we handle concept, shoot and edit end to end — so all you do is show up.',
-    perfectFor: [
-      { t: 'Construction', d: 'Timeline, progress & completion films that document the whole build.' },
-      { t: 'Real Estate', d: 'Listing & development showcases that sell the lifestyle, not just the floorplan.' },
-      { t: 'Hospitality', d: 'Venue, food & atmosphere reels that fill tables and rooms.' },
-      { t: 'Events', d: 'Highlight films & recaps you can run for years.' },
-      { t: 'Brands', d: 'Commercials & social campaigns built to convert.' },
-    ],
-  },
-  {
-    num: '02',
     tag: 'Photography',
     name: 'Photography',
     line: 'Every detail, sharp.',
@@ -42,7 +25,7 @@ const services = [
     ],
   },
   {
-    num: '03',
+    num: '02',
     tag: 'Aerial',
     name: 'Aerial & Drone',
     line: 'A view they can’t match.',
@@ -53,13 +36,13 @@ const services = [
     perfectFor: [
       { t: 'Construction', d: 'Aerial progress capture & site surveys from groundbreak to handover.' },
       { t: 'Real Estate', d: 'Property & land showcases that reveal the full scope.' },
-      { t: 'Events', d: 'Sweeping crowd & venue reveals for a cinematic open.' },
-      { t: 'Hospitality & Tourism', d: 'Location films that sell the destination.' },
+      { t: 'Events', d: 'Sweeping crowd & venue views that show the full scale.' },
+      { t: 'Hospitality & Tourism', d: 'Location imagery that sells the destination.' },
       { t: 'Acreage & Landscapes', d: 'Resorts, golf courses and large sites shown at scale.' },
     ],
   },
   {
-    num: '04',
+    num: '03',
     tag: 'Web',
     name: 'Web Design',
     line: 'Content into customers.',
@@ -77,23 +60,14 @@ const services = [
   },
 ]
 
-// cinematic poster media for the four craft tiles, matching the lane pages
+// cinematic poster media for the three craft tiles, matching the lane pages
 const CRAFT_MEDIA = {
-  '01': { video: '/hero.mp4' },
-  '02': { img: '/brisbane.jpg', w: 1800, h: 2400 },
-  '03': { video: '/hero-drone-m.mp4', poster: '/hero-drone.jpg' },
-  '04': { img: '/work-zantara.jpg', w: 1400, h: 875 },
+  '01': { img: '/brisbane.jpg', w: 1800, h: 2400 },
+  '02': { video: '/hero-drone-m.mp4', poster: '/hero-drone.jpg' },
+  '03': { img: '/work-zantara.jpg', w: 1400, h: 875 },
 }
 
 const svcIcons = {
-  Video: (
-    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-      <rect x="4" y="15" width="27" height="18" rx="3" />
-      <path d="M31 22.5l11-6v15l-11-6" />
-      <circle cx="11" cy="24" r="2.6" />
-      <circle cx="22" cy="24" r="2.6" />
-    </svg>
-  ),
   Photography: (
     <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
       <path d="M7 16h6.5l3-4h9l3 4H41a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V19a3 3 0 0 1 3-3z" />
@@ -121,7 +95,7 @@ const svcIcons = {
 
 const aboutPills = [
   'One Team',
-  'Film & Photo',
+  'Photography',
   'Drone Certified',
   'Custom Web',
   'Brisbane Based',
@@ -195,20 +169,17 @@ const workItems = [
 const featuredBuilds = workItems.slice(0, 3)
 
 // Media reel — placeholder posters use existing /public images for now.
-// Swap `poster` (and add real video links) as footage is shot.
+// Swap `poster` as new work is shot.
 const mediaItems = [
-  { cat: 'Video', title: 'Brand Films & Commercials', poster: '/brisbane.jpg', video: true },
   { cat: 'Aerial', title: 'Drone Cinematography', poster: '/work-zantara.jpg', video: true },
   { cat: 'Photography', title: 'Brand & Product Shoots', poster: '/work-noir.jpg', video: false },
-  { cat: 'Social', title: 'Short-Form Reels', poster: '/work-detailing.jpg', video: true },
   { cat: 'Photography', title: 'On-Location Coverage', poster: '/work-verdant.jpg', video: false },
-  { cat: 'Video', title: 'Promo & Event Recaps', poster: '/og.jpg', video: true },
 ]
 
 const processTracks = {
   media: {
     label: 'Media Production',
-    blurb: 'Film, photography and aerial — from first idea to final cut, every frame handled in-house.',
+    blurb: 'Photography and aerial — from first idea to final delivery, every frame handled in-house.',
     steps: [
       {
         num: '01',
@@ -226,13 +197,13 @@ const processTracks = {
         num: '03',
         phase: 'Production',
         title: 'The Shoot',
-        desc: 'Cameras roll. Film, photography and aerial captured by our own team with cinema-grade gear — directed on the day to get exactly what your brand needs.',
+        desc: 'Cameras out. Photography and aerial captured by our own team with pro-grade gear — directed on the day to get exactly what your brand needs.',
       },
       {
         num: '04',
         phase: 'Post',
         title: 'The Edit',
-        desc: 'Edited, colour-graded and scored in-house, then delivered in every format you need — ready to publish, advertise and stop the scroll.',
+        desc: 'Retouched and colour-graded in-house, then delivered in every format you need — ready to publish, advertise and stop the scroll.',
       },
     ],
   },
@@ -274,15 +245,13 @@ const pricingCards = [
     tag: 'Pay Per Project',
     name: 'Single Services',
     price: 'Starting from $550',
-    line: 'One-off shoots, films and aerials — book exactly what you need, nothing you don\'t.',
+    line: 'One-off shoots and aerials — book exactly what you need, nothing you don\'t.',
     blurb: 'Standalone sessions, each delivered fully edited with commercial rights. Pick the format that fits the brief.',
     breakdown: [
       { name: 'Corporate Headshots', price: '$550', desc: 'Up to 5 people, 3 retouched finals each. +$90 per head beyond five.' },
       { name: 'Aerial Photography', price: '$650', desc: '15+ stills, flown by a CASA-licensed pilot with NOTAM clearance.' },
-      { name: 'Social Content & Reels', price: '$750', desc: '1× hero reel (30–60s), 2× 15s cuts, captions and 2 revisions.' },
       { name: 'Brand & Product Shoot', price: '$850', desc: '25+ edited images, 3-hour session, full commercial rights.' },
       { name: 'Aerial Photo + Video', price: '$950', desc: '15+ stills plus a 60-second cinematic aerial clip.' },
-      { name: 'Brand Film & Commercial', price: '$2,200', desc: 'Full-day shoot, drone, colour grade — master plus 2 social cuts.' },
     ],
   },
   {
@@ -294,11 +263,10 @@ const pricingCards = [
     blurb: 'Built for brands and sites that need a steady stream of content — plus one-off bundles that save you up to $200.',
     breakdown: [
       { name: 'Progress Documentation Retainer', price: '$1,100/mo', desc: '2 site visits, drone each visit, 50+ images monthly. 3-month minimum.' },
-      { name: 'Content Retainer', price: '$1,400/mo', desc: 'Half-day shoot each month — 15 photos, 2 reels and captions.' },
-      { name: 'Media + Web Retainer', price: '$2,800/mo', desc: 'Content retainer plus monthly web updates and a quarterly brand film.' },
+      { name: 'Content Retainer', price: '$1,400/mo', desc: 'Half-day shoot each month — 15 photos and captions.' },
+      { name: 'Media + Web Retainer', price: '$2,800/mo', desc: 'Content retainer plus monthly web updates.' },
       { name: 'Site Milestone Visit', price: '$550', desc: 'Construction milestone capture — drone included, 25+ images.' },
       { name: 'Headshots + Brand Shoot Combo', price: '$1,200', desc: 'Save $200 — up to 5 headshots plus a full brand shoot.' },
-      { name: 'Photo + Reel Combo', price: '$1,400', desc: 'Save $200 — 25+ photos plus a hero reel and 2 short cuts.' },
     ],
   },
   {
@@ -330,17 +298,17 @@ const faqItems = [
   {
     cat: 'The Studio',
     q: 'What does Wilson Creative actually do?',
-    a: "We're a full-service creative studio in Brisbane. We shoot brand films, commercials and social content, run professional photography, fly drones for aerial work, and design custom-coded websites — all in-house, under one roof. Most clients come to us for one thing and quickly realise we can handle their entire brand, online and off.",
+    a: "We're a full-service creative studio in Brisbane. We run professional photography, fly drones for aerial work, and design custom-coded websites — all in-house, under one roof. Most clients come to us for one thing and quickly realise we can handle their entire brand, online and off.",
   },
   {
     cat: 'Pricing',
     q: 'How much does a shoot or project cost?',
-    a: "Most brand projects land between $1,500 and $3,000 — a full brand film with a shoot day, colour grade and social cuts sits around $2,200. Ongoing content retainers start from $1,100/mo. Smaller one-off sessions like headshots, aerial stills or a social reel start from $550, and custom websites from $600. Every project is custom-quoted — no padded packages, no surprises — and the pricing section above has the full breakdown.",
+    a: "One-off sessions like headshots, aerial photography or brand and product shoots start from $550, ongoing content retainers start from $1,100/mo, and custom websites from $600. Every project is custom-quoted — no padded packages, no surprises — and the pricing section above has the full breakdown.",
   },
   {
     cat: 'Media',
     q: 'What kinds of businesses do you work with?',
-    a: "All sorts — construction and trades, real estate, hospitality, events, gyms, product brands and local businesses. Construction clients love our monthly progress and completion films; real estate and hospitality come to us for photography, aerials and reels; product brands for content that actually sells. If your business has something worth showing, we can capture it.",
+    a: "All sorts — construction and trades, real estate, hospitality, events, gyms, product brands and local businesses. Construction clients love our monthly progress and completion photography and aerials; real estate and hospitality come to us for photography and aerials; product brands for content that actually sells. If your business has something worth showing, we can capture it.",
   },
   {
     cat: 'Aerial',
@@ -355,7 +323,7 @@ const faqItems = [
   {
     cat: 'General',
     q: 'Who owns the final footage and files?',
-    a: "You do — completely. Once a project's delivered, the final films, photos and website are yours to use however you like, with full rights. Nothing is locked to us, there are no lock-in contracts, and we can hand over raw files on request.",
+    a: "You do — completely. Once a project's delivered, the final photos, aerial footage and website are yours to use however you like, with full rights. Nothing is locked to us, there are no lock-in contracts, and we can hand over raw files on request.",
   },
   {
     cat: 'Web',
@@ -791,7 +759,7 @@ const goNext = () => {
             <p className="ld-name ld-desktop">
               {[...scrambled].map((char, i) => (
                 <span key={i} className={i >= 7 && i <= 14 && char === LOADER_TEXT[i] ? 'gold' : undefined}>
-                  {char === ' ' ? ' ' : char}
+                  {char === ' ' ? ' ' : char}
                 </span>
               ))}
             </p>
@@ -807,17 +775,17 @@ const goNext = () => {
       )}
 
       <Head>
-        <title>Wilson Creative Co. | Film, Photo &amp; Drone Studio Brisbane</title>
-        <meta name="description" content="Wilson Creative Co. is a full-service creative studio in Brisbane — brand films, photography, aerial drone work and custom-coded websites, produced in-house. Projects from $1,500." />
-        <meta name="keywords" content="video production Brisbane, brand films Brisbane, commercial videography Brisbane, photography Brisbane, drone videography Brisbane, aerial cinematography Brisbane, social media content Brisbane, creative studio Brisbane, custom web design Brisbane" />
+        <title>Wilson Creative Co. | Photo, Drone &amp; Web Studio Brisbane</title>
+        <meta name="description" content="Wilson Creative Co. is a full-service creative studio in Brisbane — photography, aerial drone work and custom-coded websites, produced in-house." />
+        <meta name="keywords" content="photography Brisbane, drone videography Brisbane, aerial cinematography Brisbane, creative studio Brisbane, custom web design Brisbane" />
         <link rel="canonical" href="https://wilsoncreativeco.au" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://wilsoncreativeco.au" />
         <meta property="og:title" content="Wilson Creative Co. | Brisbane Creative Studio" />
-        <meta property="og:description" content="Brand films, photography, aerial drone work and custom websites — produced in-house to make your brand impossible to ignore." />
+        <meta property="og:description" content="Photography, aerial drone work and custom websites — produced in-house to make your brand impossible to ignore." />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Wilson Creative Co. | Brisbane Creative Studio" />
-        <meta name="twitter:description" content="Film, photography, aerial &amp; web — produced in-house to make your brand impossible to ignore." />
+        <meta name="twitter:description" content="Photography, aerial &amp; web — produced in-house to make your brand impossible to ignore." />
       </Head>
 
       <SiteNav onBook={() => document.getElementById('book')?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />
@@ -841,23 +809,23 @@ const goNext = () => {
         <div className="h-grain" aria-hidden="true" />
         <div className="h-inner" ref={heroInnerRef}>
           <p className="h-eye">Brisbane Based</p>
-          <h1 className="sr-only">Media Production & Web Design in Brisbane — Wilson Creative Co.</h1>
+          <h1 className="sr-only">Photography, Drone &amp; Web Design in Brisbane — Wilson Creative Co.</h1>
           <h2 className="h1" aria-label="We make businesses unforgettable.">
             <span className="hl"><span className="hw hw1">We Make Businesses</span></span>
             <span className="hl"><span className="hw hw2 hgold">Unforgettable.</span></span>
           </h2>
-          <p className="h-sub">Cinematic film, photography, aerial &amp; web. For the businesses you build — and the moments you keep.</p>
+          <p className="h-sub">Cinematic photography, aerial &amp; web. For the businesses you build — and the moments you keep.</p>
           <div className="hero-doors">
             <a className="hero-door" href="/for-businesses" aria-label="For Businesses">
               <span className="hd-k">For</span>
               <span className="hd-t">Businesses</span>
-              <span className="hd-d">Brand films, content &amp; websites that convert.</span>
+              <span className="hd-d">Photography, aerial &amp; websites that convert.</span>
               <span className="hd-go">Explore <span className="hd-arw" aria-hidden="true">→</span></span>
             </a>
             <a className="hero-door" href="/for-events" aria-label="For Events">
               <span className="hd-k">For</span>
               <span className="hd-t">Events</span>
-              <span className="hd-d">Cinematic films &amp; photography, worth reliving.</span>
+              <span className="hd-d">Photography &amp; aerial coverage, worth reliving.</span>
               <span className="hd-go">Explore <span className="hd-arw" aria-hidden="true">→</span></span>
             </a>
           </div>
@@ -869,11 +837,11 @@ const goNext = () => {
           <p className="stag rv">What We Do</p>
           <h2 className="sh2 rv d1" id="svc-h2">One studio, <em>every format</em></h2>
           <p className="lane-sub rv d2">
-            Film, photography, aerial and web — produced in-house by one team, so your brand
+            Photography, aerial and web — produced in-house by one team, so your brand
             stays consistent across every format and built to make you impossible to ignore.
           </p>
         </div>
-        <div className="craft-grid">
+        <div className="craft-grid craft-grid-3">
           {services.map((s, i) => (
             <button
               type="button"
@@ -905,7 +873,7 @@ const goNext = () => {
           <p className="stag rv">Book A Call</p>
           <h2 className="sh2 rv d1" id="book-h2">Pick a time that <em>suits you</em></h2>
           <p className="lane-sub rv d2">
-            A quick, no-pressure chat about your project — film, photo, aerial or web.
+            A quick, no-pressure chat about your project — photo, aerial or web.
             Grab a slot below and we&apos;ll take it from there.
           </p>
         </div>
@@ -1065,12 +1033,12 @@ const goNext = () => {
                 <p className="gal-eyebrow">Recent Shoots</p>
                 <span className="gal-empty-ico" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-                    <rect x="2.5" y="6.5" width="13" height="11" rx="2" />
-                    <path d="M15.5 10l6-3.2v10.4l-6-3.2z" />
+                    <path d="M3 8h4l1.5-2h7L17 8h4a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" />
+                    <circle cx="12" cy="14" r="3.6" />
                   </svg>
                 </span>
-                <h4 className="gal-empty-title">Fresh footage, <em>rolling soon</em></h4>
-                <p className="gal-empty-sub">We&apos;re out shooting now. Our showreel and full media portfolio will live right here — be one of the first brands featured.</p>
+                <h4 className="gal-empty-title">Fresh shoots, <em>rolling soon</em></h4>
+                <p className="gal-empty-sub">We&apos;re out shooting now. Our full photography and aerial portfolio will live right here — be one of the first brands featured.</p>
                 <a href="#contact" className="btn-g gal-empty-cta" onClick={e => { handleNav(e, '#contact'); closeGallery() }}>Work With Us →</a>
               </div>
             )}
@@ -1158,7 +1126,6 @@ const goNext = () => {
                     <input className="modal-input" type="text" placeholder="Business Name" value={modalForm.business} onChange={e => setModalForm(f => ({ ...f, business: e.target.value }))} />
                     <select className="modal-input modal-select" value={modalForm.field} onChange={e => setModalForm(f => ({ ...f, field: e.target.value }))}>
                       <option value="">What do you need?</option>
-                      <option>Film &amp; Video</option>
                       <option>Photography</option>
                       <option>Aerial &amp; Drone</option>
                       <option>Web Design</option>
