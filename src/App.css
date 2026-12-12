@@ -4603,3 +4603,7 @@ iframe{
     aspect-ratio:16 / 8;
   }
 }
+/* Homepage service tiles: a little shorter so the landscape photos show more */
+@media(min-width:521px){
+  #services .craft-tile{ aspect-ratio:4 / 5; }
+}
