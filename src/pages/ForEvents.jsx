@@ -161,7 +161,7 @@ export default function ForEvents() {
             </p>
           </div>
 
-          <div className="craft-grid craft-grid-3">
+         <div className="craft-grid craft-grid-3 events-craft-grid">
             {eventServices.map((s, i) => (
               <article
                 className="craft-tile rv"
