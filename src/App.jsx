@@ -64,7 +64,8 @@ const services = [
 const CRAFT_MEDIA = {
   '01': { img: '/brisbane.jpg', w: 2576, h: 1644, pos: '72% 50%' },
   '02': { video: '/hero-drone-m.mp4', poster: '/hero-drone.jpg' },
-  '03': { img: '/work-noir.jpg', back: '/work-zantara.jpg', w: 2576, h: 1146 },
+  // Web Design preview: Zantara is the hero in front; Noir sits behind it.
+  '03': { img: '/work-zantara.jpg', back: '/work-noir.jpg', w: 2576, h: 1146 },
 }
 
 const svcIcons = {
@@ -830,7 +831,7 @@ export default function App() {
       <section id="services" className="secpad" aria-labelledby="svc-h2">
         <div className="lane-head">
           <p className="stag rv">What We Do</p>
-          <h2 className="sh2 rv d1" id="svc-h2">One studio, <em>every format</em></h2>
+          <h2 className="sh2 rv d1" id="svc-h2">One studio, <em>three disciplines</em></h2>
           <p className="lane-sub rv d2">
             Photography, drone coverage and web — produced in-house by one team, so your brand
             stays consistent across every format and built to make you impossible to ignore.
@@ -846,7 +847,7 @@ export default function App() {
               onClick={() => openSvc(s)}
               aria-haspopup="dialog"
             >
-                          <span className="craft-media" aria-hidden="true">
+              <span className="craft-media" aria-hidden="true">
                 {CRAFT_MEDIA[s.num]?.video
                   ? <video src={CRAFT_MEDIA[s.num].video} poster={CRAFT_MEDIA[s.num].poster} autoPlay muted loop playsInline preload="metadata" />
                   : (
