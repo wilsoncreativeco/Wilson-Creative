@@ -4618,8 +4618,8 @@ iframe{
 #services .craft-tile:nth-child(3) .craft-media::after{
   content:'';
   position:absolute;
-  width:72%;
-  height:25px;
+  width:94%;
+  height:28px;
   border:1px solid rgba(197,164,74,.28);
   border-bottom:0;
   border-radius:12px 12px 0 0;
@@ -4632,21 +4632,21 @@ iframe{
 }
 #services .craft-tile:nth-child(3) .craft-media::before{
   z-index:1;
-  top:7%;
-  left:9%;
+  top:4%;
+  left:3%;
   filter:brightness(.78);
 }
 #services .craft-tile:nth-child(3) .craft-media::after{
   z-index:4;
-  top:27%;
-  left:25%;
+  top:19%;
+  left:10%;
   box-shadow:0 18px 45px rgba(0,0,0,.48);
 }
 
 #services .craft-tile:nth-child(3) .craft-media img{
   position:absolute;
-  width:72%;
-  height:34%;
+  width:94%;
+  height:53%;
   object-fit:cover;
   object-position:top center;
   border:1px solid rgba(197,164,74,.25);
@@ -4657,17 +4657,17 @@ iframe{
 }
 #services .craft-tile:nth-child(3) .craft-media .craft-back{
   z-index:1;
-  top:calc(7% + 25px);
-  left:9%;
-  height:32%;
+  top:calc(4% + 28px);
+  left:3%;
+  height:53%;
   filter:brightness(.68) saturate(.82);
   box-shadow:0 22px 42px rgba(0,0,0,.32);
 }
 #services .craft-tile:nth-child(3) .craft-media .craft-front{
   z-index:3;
-  top:calc(27% + 25px);
-  left:25%;
-  height:35%;
+  top:calc(19% + 28px);
+  left:10%;
+  height:55%;
   filter:saturate(.94) contrast(1.02);
   box-shadow:0 28px 58px rgba(0,0,0,.48), 0 0 34px rgba(197,164,74,.12);
 }
@@ -4689,10 +4689,10 @@ iframe{
   #services .craft-tile:nth-child(3) .craft-media img{
     width:58%;
   }
-  #services .craft-tile:nth-child(3) .craft-media::before{ top:9%; left:14%; }
-  #services .craft-tile:nth-child(3) .craft-media::after{ top:22%; left:30%; }
-  #services .craft-tile:nth-child(3) .craft-media .craft-back{ top:calc(9% + 25px); left:14%; }
-  #services .craft-tile:nth-child(3) .craft-media .craft-front{ top:calc(22% + 25px); left:30%; }
+  #services .craft-tile:nth-child(3) .craft-media::before{ top:6%; left:8%; }
+  #services .craft-tile:nth-child(3) .craft-media::after{ top:19%; left:22%; }
+  #services .craft-tile:nth-child(3) .craft-media .craft-back{ top:calc(6% + 28px); left:8%; }
+  #services .craft-tile:nth-child(3) .craft-media .craft-front{ top:calc(19% + 28px); left:22%; }
 }
 
 @media(max-width:520px){
