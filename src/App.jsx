@@ -36,7 +36,7 @@ const services = [
     perfectFor: [
       { t: 'Construction', d: 'Aerial progress capture & site surveys from groundbreak to handover.' },
       { t: 'Real Estate', d: 'Property & land showcases that reveal the full scope.' },
-      { t: 'Events', d: 'Sweeping crowd & venue views that show the full scale.' },
+      { t: 'Corporate Events', d: 'Professional coverage of conferences, launches, networking events and business functions.' },
       { t: 'Hospitality & Tourism', d: 'Location imagery that sells the destination.' },
       { t: 'Acreage & Landscapes', d: 'Resorts, golf courses and large sites shown at scale.' },
     ],
@@ -64,7 +64,7 @@ const services = [
 const CRAFT_MEDIA = {
   '01': { img: '/brisbane.jpg', w: 2576, h: 1644, pos: '72% 50%' },
   '02': { video: '/hero-drone-m.mp4', poster: '/hero-drone.jpg' },
-  '03': { img: '/noir.jpg', back: '/work-zantara.jpg', w: 2576, h: 1146 },
+  '03': { img: '/work-noir.jpg', back: '/work-zantara.jpg', w: 2576, h: 1146 },
 }
 
 const svcIcons = {
@@ -820,7 +820,7 @@ export default function App() {
             <a className="hero-door" href="/for-events" aria-label="For Events">
               <span className="hd-k">For</span>
               <span className="hd-t">Events</span>
-              <span className="hd-d">Photography &amp; aerial coverage, worth reliving.</span>
+              <span className="hd-d">Professional photography &amp; aerial coverage for corporate events.</span>
               <span className="hd-go">Explore <span className="hd-arw" aria-hidden="true">→</span></span>
             </a>
           </div>
