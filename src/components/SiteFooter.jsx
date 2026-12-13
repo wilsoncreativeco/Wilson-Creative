@@ -7,13 +7,12 @@ export default function SiteFooter() {
       <div className="ft">
         <div className="fb">
           <p className="fb-name">Wilson <span>Creative</span> Co.</p>
-          <p className="fb-tag">One studio for film, photography, aerial &amp; web. We make brands impossible to ignore.</p>
+          <p className="fb-tag">One studio for photography, aerial &amp; web. We make brands impossible to ignore.</p>
           <p className="fb-loc"><span aria-hidden="true">◆</span> Brisbane, QLD · Available Australia-wide</p>
         </div>
         <div className="f-cols">
           <div className="fc">
             <p>What We Do</p>
-            <a href="/for-businesses">Film &amp; Video</a>
             <a href="/for-businesses">Photography</a>
             <a href="/for-businesses">Aerial &amp; Drone</a>
             <a href="/web-design-brisbane">Web Design</a>
