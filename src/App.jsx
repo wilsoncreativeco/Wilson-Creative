@@ -64,7 +64,7 @@ const services = [
 const CRAFT_MEDIA = {
   '01': { img: '/brisbane.jpg', w: 2576, h: 1644, pos: '72% 50%' },
   '02': { video: '/hero-drone-m.mp4', poster: '/hero-drone.jpg' },
-  '03': { img: '/web-noir.jpg', back: '/work-zantara.jpg', w: 2576, h: 1146 },
+  '03': { img: '/noir.jpg', back: '/work-zantara.jpg', w: 2576, h: 1146 },
 }
 
 const svcIcons = {
