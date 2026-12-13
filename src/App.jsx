@@ -29,10 +29,10 @@ const services = [
     tag: 'Aerial',
     name: 'Aerial & Drone',
     line: 'A view they can’t match.',
-    desc: 'Licensed drone cinematography that gives your brand a perspective competitors simply can’t reach.',
+    desc: 'Licensed drone photography and aerial video that give your brand a perspective competitors simply can’t reach.',
     deliverables: ['4K Aerial', 'Real Estate', 'Construction', 'Landscapes'],
     glow: '197,164,74',
-    approach: 'CASA-licensed drone work that adds scale and cinema to any project — flown safely, legally and beautifully.',
+    approach: 'CASA-licensed drone photography and aerial video that add scale to any project — flown safely, legally and beautifully.',
     perfectFor: [
       { t: 'Construction', d: 'Aerial progress capture & site surveys from groundbreak to handover.' },
       { t: 'Real Estate', d: 'Property & land showcases that reveal the full scope.' },
@@ -251,7 +251,7 @@ const pricingCards = [
       { name: 'Corporate Headshots', price: '$550', desc: 'Up to 5 people, 3 retouched finals each. +$90 per head beyond five.' },
       { name: 'Aerial Photography', price: '$650', desc: '15+ stills, flown by a CASA-licensed pilot with NOTAM clearance.' },
       { name: 'Brand & Product Shoot', price: '$850', desc: '25+ edited images, 3-hour session, full commercial rights.' },
-      { name: 'Aerial Photo + Video', price: '$950', desc: '15+ stills plus a 60-second cinematic aerial clip.' },
+      { name: 'Aerial Photo + Drone Video', price: '$950', desc: '15+ stills plus a 60-second cinematic drone clip.' },
     ],
   },
   {
@@ -313,7 +313,7 @@ const faqItems = [
   {
     cat: 'Aerial',
     q: 'Is your drone work licensed and insured?',
-    a: "Yes. All aerial work is flown by a licensed drone pilot and fully insured, so your shoot is covered and compliant. We capture 4K cinematic aerials, site-progress footage and surveys — whether that's a construction site, acreage, a venue or a property.",
+    a: "Yes. All aerial work is flown by a licensed drone pilot and fully insured, so your shoot is covered and compliant. We capture 4K aerial photography and drone video, site-progress imagery and surveys — whether that's a construction site, acreage, a venue or a property.",
   },
   {
     cat: 'General',
@@ -323,7 +323,7 @@ const faqItems = [
   {
     cat: 'General',
     q: 'Who owns the final footage and files?',
-    a: "You do — completely. Once a project's delivered, the final photos, aerial footage and website are yours to use however you like, with full rights. Nothing is locked to us, there are no lock-in contracts, and we can hand over raw files on request.",
+    a: "You do — completely. Once a project's delivered, the final photos, drone footage and website are yours to use however you like, with full rights. Nothing is locked to us, there are no lock-in contracts, and we can hand over raw files on request.",
   },
   {
     cat: 'Web',
@@ -809,7 +809,7 @@ export default function App() {
             <span className="hl"><span className="hw hw1">We Make Businesses</span></span>
             <span className="hl"><span className="hw hw2 hgold">Unforgettable.</span></span>
           </h2>
-          <p className="h-sub">Cinematic photography, aerial &amp; web. For the businesses you build — and the moments you keep.</p>
+          <p className="h-sub">Photography, licensed drone coverage &amp; web. For the businesses you build — and the moments you keep.</p>
           <div className="hero-doors">
             <a className="hero-door" href="/for-businesses" aria-label="For Businesses">
               <span className="hd-k">For</span>
@@ -832,7 +832,7 @@ export default function App() {
           <p className="stag rv">What We Do</p>
           <h2 className="sh2 rv d1" id="svc-h2">One studio, <em>every format</em></h2>
           <p className="lane-sub rv d2">
-            Photography, aerial and web — produced in-house by one team, so your brand
+            Photography, drone coverage and web — produced in-house by one team, so your brand
             stays consistent across every format and built to make you impossible to ignore.
           </p>
         </div>
