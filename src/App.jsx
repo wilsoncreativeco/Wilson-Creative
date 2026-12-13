@@ -804,7 +804,6 @@ export default function App() {
         <div className="h-ov" aria-hidden="true" />
         <div className="h-grain" aria-hidden="true" />
         <div className="h-inner" ref={heroInnerRef}>
-          <p className="h-eye">Brisbane Based</p>
           <h1 className="sr-only">Photography, Drone &amp; Web Design in Brisbane — Wilson Creative Co.</h1>
           <h2 className="h1" aria-label="We make businesses unforgettable.">
             <span className="hl"><span className="hw hw1">We Make Businesses</span></span>
