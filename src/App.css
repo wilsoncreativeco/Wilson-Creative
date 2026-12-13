@@ -4704,3 +4704,14 @@ iframe{
   #services .craft-tile:nth-child(3) .craft-media .craft-back{ width:78%; height:32%; top:calc(5% + 25px); left:5%; }
   #services .craft-tile:nth-child(3) .craft-media .craft-front{ width:76%; height:38%; top:calc(25% + 25px); left:18%; }
 }
+/* For Events — give the remaining service cards more room */
+.events-craft-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(22px, 3vw, 40px);
+}
+
+@media (max-width: 520px) {
+  .events-craft-grid {
+    grid-template-columns: 1fr;
+  }
+}
